@@ -1,0 +1,243 @@
+{
+  "schema": "ucan-html-manifest-v1",
+  "artifact": "UCAN_Lesson_21_HTML_v1.0.7_Owner_UX_Trim_Navigation_PreReview.zip",
+  "production_status": "OWNER-REQUESTED UX MICRO-CORRECTION v1.0.7 CANDIDATE — NOT ACCEPTED FOR RELEASE; EDITORIAL/DESIGNER PARITY RECONCILIATION REQUIRED",
+  "lesson_id": "UCAN-L21",
+  "module": 5,
+  "lesson": 21,
+  "governance_decision": "UCAN-L21-ASSESSMENT-COMPLETION-POLICY-MC-APPROVED-20261031",
+  "controlled_source": {
+    "ks006": "1BwZpfP8Yw38UrB38WMc8_1DDNrObL01U",
+    "academic_structure": "1Xs0K0NGf1YLisfBowhzYrIw6Mk6_2qpw",
+    "blueprint": "1Txrr4Hm2J82KcW6SwDsei2zd7ENJW07p",
+    "master_matrix": "1fWUe-HAL3pvWvCQD7Ty4c8Sqx7P8A9kQ",
+    "learning_design": "1SAmzyiTwWDKlhJzPsGBvl7qldWRZ1Yat",
+    "editorial": {
+      "drive_id": "12Klkitxbab6MGyOwilDKhlrINrlim2Oj",
+      "size": 66982,
+      "sha256": "26125f7facdef5ddbebfe92ab31b6897c175e6ea703685ed1486b6162f702302"
+    },
+    "assessment": {
+      "drive_id": "13sGRdQJ3i4KtAbycIr_bYM7NcJl2Waub",
+      "sha256": "05a9a98e92ade91c77bd6191b749e9002cee1f9ec70161857945ec7b58b2f311"
+    },
+    "designer": "1qcS4xbrnKdbS1aY18_qMk8_9sF7cijRi5IUnikeHtPc",
+    "methodical_qa": "1nFhudNpyhb_oruZeGGHUTDtwkHx9wJdo8rfZ-hjckjo",
+    "governance_handoff": "139K2s9p9oa4FDHYG2WYBDvo9MmqYGIcawo4M9roeSVk",
+    "html_lms_standard": "1N2x5rEs6Wn2u3vbdFehFJ341CsKR5zwU"
+  },
+  "routes": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09"
+  ],
+  "components": {
+    "html_first": 10,
+    "interactive": 5,
+    "static_or_generated": 0,
+    "optional_ai": "Owner-directed lean P07: learner ¶98 visually removed; exact hidden ¶173 prompt + CURRENT note; clipboard/manual fallback retained; no auto-transfer or score."
+  },
+  "assessment": {
+    "items": 5,
+    "keys": "C-A-D-B-C",
+    "pass_threshold": "5/5",
+    "retries": "unlimited",
+    "timing": "post-submission",
+    "portfolio_note_graded": false
+  },
+  "portfolio": {
+    "count": 1,
+    "format": "free-form",
+    "save": "local automatic, when browser storage available",
+    "export": "local Unicode text PDF (embedded subset and ToUnicode), no raster pages",
+    "delete": "separate confirmation",
+    "reset_preserves_note": true
+  },
+  "external_scripts": false,
+  "external_fonts": false,
+  "generated_images": false,
+  "network_transmission": false,
+  "known_limitations": [
+    "Actual authorized HTTP(S)-origin browser tests, reload/localStorage persistence and owner acceptance still pending.",
+    "Screen-reader and PDF/UA compliance not independently verified.",
+    "L22 destination is null and button disabled until verified owner URL is separately authorized.",
+    "Five external resource and two optional provider live links/privacy terms not independently verified.",
+    "Low-stakes assessment keys remain inspectable in client JS; not a secure certification exam.",
+    "Controlled manifest excluded from public runtime allowlist; actual deployment enforcement not tested.",
+    "Owner anyone:writer Drive permission risk unresolved; no permissions changed."
+  ],
+  "manifest_integrity_note": "One canonical files map; records only three runtime member hashes; manifest self-hash intentionally excluded.",
+  "accessible_pdf_correction": {
+    "decision": "UCAN-L21-HTML-v1.0-MC-BASELINE-VERIFIED-PDF-A11Y-BLOCK-20261031",
+    "defect": "HTML21-A11Y-PDF-01",
+    "change_scope": "js/lesson.js PDF text writer and one caller whitespace-preservation refinement; manifest.json metadata only",
+    "engine": "offline text-based PDF /Type0 /CIDFontType2 with embedded renamed DejaVu font subset and /ToUnicode CMap",
+    "dependency": "subset of locally licensed DejaVu glyphs embedded as data within js/lesson.js; no font file/CDN/API/script dependency",
+    "font_license": "DejaVu Fonts, Bitstream Vera license; DejaVu modifications public-domain; attribution included in code",
+    "raster_fallback": false,
+    "network_conversion": false,
+    "new_visible_controls": false,
+    "limitations": "Text selectable/searchable and ToUnicode mapped; not asserted tagged PDF/UA, screen-reader full semantic structure remains to be tested; unusual unsupported Unicode symbols report error without replacing note"
+  },
+  "resource_urls": [
+    "https://ebrdgreencities.com/policy-tool/category/energy/energy-performance-contracting/",
+    "https://ebrdgreencities.com/policy-tool/category/finance/financial-accountability-and-transparency2/",
+    "https://citiesclimatefinance.org/financial-instruments",
+    "https://saee.gov.ua/diialnist/enerhoefektyvnis/enerhoservis",
+    "https://zakon.rada.gov.ua/laws/show/327-19"
+  ],
+  "editorial_mapping": {
+    "P01": "0-9",
+    "P02": "10-23",
+    "P03": "24-44",
+    "P04": "45-64",
+    "P05": "65-77",
+    "P06": "78-84",
+    "P07": "85-98",
+    "P08": "Assessment v1.1 frozen",
+    "P09": "99-107",
+    "internal_appendix": "108-196 EXCLUDED; paragraph 173 is INTERNAL JS payload ONLY"
+  },
+  "predecessor": {
+    "drive_id": "19-rzMjcyofE4pc9bIbBuywDeN2KCiqxa",
+    "size": 309168,
+    "sha256": "bf38074b71ced890f7c9dd7b7bb65237a12c0979af3118b77d1449153aaeda22"
+  },
+  "files": {
+    "index.html": {
+      "bytes": 64455,
+      "sha256": "6f7d54e8ee2b1e56b50ee5faa120dabe57c1f324dbcb566213ff285420fb48c0"
+    },
+    "css/style.css": {
+      "bytes": 18567,
+      "sha256": "0ca0e5d2457ca7b0cf0533cf5f4d6ce006dcb9d811bb46aadbc222ad2b7e92a6"
+    },
+    "js/lesson.js": {
+      "bytes": 551272,
+      "sha256": "c74ef79a0a1771920a4e86baba094459719dbcfcfa871d4f3ce6ca1c37bedd2b"
+    }
+  },
+  "public_runtime_boundary": {
+    "publish_allowlist": [
+      "index.html",
+      "css/style.css",
+      "js/lesson.js"
+    ],
+    "controlled_internal_only": [
+      "manifest.json"
+    ],
+    "deployment_rule": "Publish ONLY the three allowlisted runtime files with their relative paths. Retain manifest.json in the controlled ZIP for configuration verification; never place manifest.json or internal governance metadata in public web roots.",
+    "assessment_security_boundary": "QA21-103-SEC-01: Main Consultant accepted a low-stakes client-side assessment risk with the public runtime boundary. Correct answer keys in js/lesson.js remain inspectable in browser source. This is NOT a secure certification examination.",
+    "server_change": "none; no new backend or key protection claimed"
+  },
+  "accessibility_semantic_correction": {
+    "finding": "QA21-103-A11Y-02",
+    "scope": "HTML heading semantics and one CSS selector only; approved visible text and JS unchanged",
+    "changes": [
+      "Sidebar navigation title h2 replaced with styled p; nav gets aria-label, so no pre-main page heading precedes route H1",
+      "P01 existing h3 LO heading promoted to h2",
+      "P05 existing h3 pilot-to-scaling heading promoted to h2",
+      "P08 assessment feedback region reuses its existing accessible label as visually-hidden h2 before JS-inserted h3/h4 feedback headings"
+    ],
+    "browser_accessibility_qualification": "No real HTTP-origin, screen-reader or PDF/UA acceptance in this bounded correction"
+  },
+  "editorial_tables": {
+    "learner_facing": 6,
+    "internal_excluded": 1,
+    "learner_table_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "change_scope": {
+    "learner_text": "Editorial v1.0.5 ¶0–107 transferred EXCEPT owner-directed removal of ¶98 from learner HTML; requires editorial/designer source parity correction before final release.",
+    "ai": "Owner requested removal of verbose ¶98 visible copy; privacy ¶96 and copy flow ¶97 preserved; immutable prompt ¶173 + current note retained; accessible manual fallback shown only on failure.",
+    "visual": "ONE native HTML-first four-step source ¶14 pathway in P02 reusing component A01; no generated graphics",
+    "reflection": "P09 ¶99–107 retained; only visible L22 button, disabled while URL=null; no P07 return CTA, no pending URL copy, no sticky Next on P09.",
+    "assessment": "Frozen Q21-01..05 SOURCE byte-identical; C-A-D-B-C; 5/5 unlimited retries",
+    "doctype": "L21-105-HTML-01 fixed, exactly one <!DOCTYPE html>",
+    "public_boundary": "index.html; css/style.css; js/lesson.js only; manifest.json internal"
+  },
+  "source_transfer_qa": {
+    "paragraph_range": "0-107",
+    "source_nonempty_learner_paragraphs": 103,
+    "static_html_paragraphs": 96,
+    "dynamic_formative_paragraph_indices": [
+      42,
+      43,
+      44,
+      75,
+      76,
+      77
+    ],
+    "blank_source_paragraph_indices": [
+      16,
+      38,
+      40,
+      56,
+      93
+    ],
+    "optional_static_example": [
+      91,
+      92
+    ],
+    "internal_excluded": "108-196, except paragraph 173 consumed as hidden immutable JS payload",
+    "source_tables_learner_exact": 6,
+    "source_tables_internal_excluded": 1
+  },
+  "visual_scope": {
+    "count": 1,
+    "type": "native semantic HTML/CSS, no image asset",
+    "component": "L21-A01 reused",
+    "route": "P02",
+    "editorial_source_paragraph": 14
+  },
+  "completion_navigation": {
+    "l22_destination_url": null,
+    "l22_button": "single visible forward CTA on P09, disabled until owner-verified URL; no pending-status text",
+    "return_to_note": "removed per owner decision; P09 reflection prose still refers to existing P07 note"
+  },
+  "public_runtime_allowlist": [
+    "index.html",
+    "css/style.css",
+    "js/lesson.js"
+  ],
+  "internal_only": [
+    "manifest.json",
+    "source/governance metadata",
+    "QA reports"
+  ],
+  "html_corrections": {
+    "L21-105-HTML-01": "duplicate <!DOCTYPE html> corrected to exactly one"
+  },
+  "owner_change_2026_11_03": {
+    "authorization": "Owner direct instruction in chat; NOT an accepted Editorial or Designer successor",
+    "visible_removed": [
+      "P07 editorial paragraph 98",
+      "P09 pending-link notice",
+      "P09 back-to-note button",
+      "P09 sticky Next button",
+      "P07 redundant initial AI status"
+    ],
+    "unchanged_security_behavior": [
+      "P07 privacy warning visible",
+      "clipboard fallback only when copying fails",
+      "no AI auto-send",
+      "Assessment unchanged"
+    ],
+    "style": "Decorative emoji cues matching L20 pattern; retain UCAN navy/blue palette; no new image URL or asset",
+    "open_source_parity": "Editorial v1.0.5 paragraph 98 and Designer v1.0.4 still include removed copy/navigation; require separate controlled upstream reconciliation",
+    "owner_browser_acceptance": "NOT VERIFIED: test environment unavailable. This is NOT a release approval.",
+    "repository": "UQDevelop desired by owner; NOT deployed or pushed in this gate"
+  }
+}
