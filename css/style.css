@@ -68,3 +68,14 @@
 .app-header .ucan-previous-lesson:hover{text-decoration:underline}
 .app-header .ucan-previous-lesson:focus-visible{outline:3px solid #e7a71f;outline-offset:2px}
 @media(max-width:680px){.app-header{flex-wrap:wrap;column-gap:8px;row-gap:6px}}
+
+/* Horizontal course navigation for desktop and mobile. */
+.app-layout{display:block;max-width:min(100%,1010px);padding-top:12px}
+.lesson21-route-nav{display:flex;gap:8px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;width:min(calc(100% - 40px),var(--content));margin:0 auto;padding:10px 4px 12px}
+.lesson21-route-nav .route-link{flex:0 0 auto;width:auto;min-width:0;max-width:none;min-height:44px;white-space:nowrap;align-items:center;border:1px solid var(--line);border-radius:999px;background:white;color:var(--navy);font-weight:700}
+.lesson21-route-nav .route-link:hover:not(:disabled):not([aria-current="page"]){background:var(--teal-soft)}
+.lesson21-route-nav .route-link[aria-current="page"]{background:var(--navy);border-color:var(--navy);color:white}
+.lesson21-route-nav .route-link[aria-current="page"] .route-number{color:inherit}
+.lesson21-route-nav .route-link:focus-visible{outline:3px solid #bd8010;outline-offset:1px}
+@media(max-width:680px){.lesson21-route-nav{width:calc(100% - 24px)}.lesson21-route-nav .route-link{font-size:.82rem}}
+@media print{.lesson21-route-nav{display:none!important}.app-layout{max-width:none;padding:0}}
