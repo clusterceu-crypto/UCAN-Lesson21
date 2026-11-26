@@ -62,3 +62,9 @@
 #p07 .note-title::before{content:"📝 ";font-size:.95em}
 #ai-review-heading::before{content:"🤖 ";font-size:1em}
 #p09 .completion-panel h2::before{content:"✅ ";font-size:.91em}
+
+/* Link to the previous UCAN lesson. */
+.app-header .ucan-previous-lesson{display:inline-flex;align-items:center;justify-content:center;gap:.35em;flex:0 0 auto;min-height:42px;box-sizing:border-box;padding:6px 10px;border:1px solid currentColor;border-radius:9px;text-decoration:none;font-size:.8rem;font-weight:700;line-height:1.2;color:#fff}
+.app-header .ucan-previous-lesson:hover{text-decoration:underline}
+.app-header .ucan-previous-lesson:focus-visible{outline:3px solid #e7a71f;outline-offset:2px}
+@media(max-width:680px){.app-header{flex-wrap:wrap;column-gap:8px;row-gap:6px}}
